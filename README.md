@@ -1,3 +1,5 @@
+![Quay Dispatch: a Petri net puzzle game in eight levels](assets/cover.jpg)
+
 # Quay Dispatch
 
 **[Play in your browser](https://sh1rany.github.io/quay-dispatch/game/)** · English / 中文 · Desktop and mobile
